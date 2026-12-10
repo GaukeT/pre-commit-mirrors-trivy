@@ -11,25 +11,25 @@ permissions:
 
 jobs:
   main-windows:
-    uses: asottile/workflows/.github/workflows/tox.yml@v1.8.1
+    uses: asottile/workflows/.github/workflows/tox.yml@v1.11.1
     with:
-      env: '["py39"]'
+      env: '["py311"]'
       os: windows-2025-vs2026
       wheel-tags: true
   main-macos:
-    uses: asottile/workflows/.github/workflows/tox.yml@v1.8.1
+    uses: asottile/workflows/.github/workflows/tox.yml@v1.11.1
     with:
-      env: '["py39"]'
+      env: '["py311"]'
       os: macos-latest
       wheel-tags: true
   main-macos-intel:
-    uses: asottile/workflows/.github/workflows/tox.yml@v1.8.1
+    uses: asottile/workflows/.github/workflows/tox.yml@v1.11.1
     with:
-      env: '["py39"]'
-      os: macos-15
+      env: '["py311"]'
+      os: macos-15-intel
       wheel-tags: true
   main-linux:
-    uses: asottile/workflows/.github/workflows/tox.yml@v1.8.1
+    uses: asottile/workflows/.github/workflows/tox.yml@v1.11.1
     with:
-      env: '["py39"]'
+      env: '["py311"]'
       os: ubuntu-latest
